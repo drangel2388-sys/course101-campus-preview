@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#192340"/>
+      <stop offset="100%" stop-color="#0f1526"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d580"/>
+      <stop offset="100%" stop-color="#c9963b"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#bg)"/>
+  <path d="M64 14 L104 28 V62 C104 88 86 105 64 114 C42 105 24 88 24 62 V28 Z"
+        fill="#141c33" stroke="url(#gold)" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M64 22 L96 33 V61 C96 82 81 96 64 104 C47 96 32 82 32 61 V33 Z"
+        fill="none" stroke="#e6b95c" stroke-opacity="0.35" stroke-width="1.5"/>
+  <polygon points="64,30 67,38 75,38 69,43 71,51 64,46 57,51 59,43 53,38 61,38" fill="#f2cf78"/>
+  <text x="64" y="80" text-anchor="middle" font-family="Georgia, serif"
+        font-size="32" font-weight="700" letter-spacing="1" fill="#f7f1e1">101</text>
+  <line x1="42" y1="88" x2="86" y2="88" stroke="#e6b95c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+</svg>
