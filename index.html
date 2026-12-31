@@ -2772,6 +2772,72 @@ body.v11in #ipanel.v11pc.libpanel-covers.open #v11lib-panelmodal.v11lib-modal.v1
  #ipanel #v11lib-panelmodal .v11lib-body{flex:0 0 auto;overflow:visible}
 }
 
+/* ===== Full Library Catalog page ===== */
+#main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .row:has(> #q){display:none}
+#main #libres #v11lib-fullmodal.v11lib-modal.v11lib-central.v11lib-fullmode{
+ width:100%;max-width:none;height:auto;max-height:none;box-sizing:border-box;
+ overflow:visible;transform:none;border-radius:16px;box-shadow:none;min-width:0;color:#eef2f8;
+}
+#main #libres{min-width:0;max-width:100%}
+#main #v11lib-fullmodal .v11lib-head{border-radius:16px 16px 0 0;box-sizing:border-box}
+#main #v11lib-fullmodal :is(.v11lib-body,.v11lib-body.stream){overflow:visible;flex:none;min-width:0;box-sizing:border-box;padding-bottom:22px}
+#main #v11lib-fullmodal :is(.v11lib-htitle,.v11lib-hero-t,.v11lib-detail-t,.v11lib-ctit){color:#fffaf0!important;-webkit-text-fill-color:#fffaf0!important}
+#main #v11lib-fullmodal :is(.v11lib-row-t,.v11lib-othermatch h3){color:#f3f6ff!important;-webkit-text-fill-color:#f3f6ff!important;overflow-wrap:anywhere}
+#main #v11lib-fullmodal .v11lib-gh{color:#9fd8ff!important;-webkit-text-fill-color:#9fd8ff!important}
+#main #v11lib-fullmodal .v11lib-sh{color:rgba(218,226,244,.78)!important;-webkit-text-fill-color:rgba(218,226,244,.78)!important}
+#main #v11lib-fullmodal .v11lib-video-group{color:#e8ca96!important;-webkit-text-fill-color:#e8ca96!important}
+#main #v11lib-fullmodal a.v11lib-btn{color:#eef3ff!important;-webkit-text-fill-color:#eef3ff!important}
+#main #v11lib-fullmodal a.v11lib-btn.hosted{color:#d1fae5!important;-webkit-text-fill-color:#d1fae5!important}
+#main #v11lib-fullmodal input.v11lib-search,
+#main #v11lib-fullmodal select.v11lib-fullweek{background:#0c1019!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:1px solid rgba(255,255,255,.25);border-radius:10px;min-width:0;width:100%;box-sizing:border-box;font-size:16px}
+#main #v11lib-fullmodal input.v11lib-search::placeholder{color:#b6bfd2;-webkit-text-fill-color:#b6bfd2;opacity:1}
+#main #v11lib-fullmodal .v11lib-tab.on,
+#main #v11lib-fullmodal .v11lib-viewbtn.on{background:#5145cb;border-color:#9a8fff;color:#fff}
+#main #v11lib-fullmodal .v11lib-btn.pri{background:#5145cb;border-color:#978dff;color:#fff!important;-webkit-text-fill-color:#fff!important}
+#main #v11lib-fullmodal .v11lib-btn{box-sizing:border-box}
+#main #v11lib-fullmodal :is(.v11lib-tab,.v11lib-chip){box-sizing:border-box}
+#main #v11lib-fullmodal :is(.v11lib-card,.v11lib-cmeta,.v11lib-cmeta span,.v11lib-hero-p){overflow-wrap:anywhere;min-width:0}
+#main #v11lib-fullmodal .v11lib-tabs{min-width:0;margin-top:8px}
+#main #v11lib-fullmodal .v11lib-tabs::after{content:none}
+#main #v11lib-fullmodal .v11lib-othermatch .v11lib-chip{white-space:normal;max-width:100%}
+#main #v11lib-fullmodal .v11lib-hero .v11lib-cover .v11lib-fbadge{right:3px;top:4px;max-width:calc(100% - 9px);padding:2px 3px;font-size:8.5px;letter-spacing:0}
+#main #v11lib-fullmodal .v11lib-detail{position:fixed;inset:0;z-index:9995}
+#main #v11lib-fullmodal .v11lib-full-locked{cursor:default}
+#main #v11lib-fullmodal .v11lib-full-lockicon{position:absolute;top:28%;left:0;right:0;text-align:center;font-size:28px;z-index:1}
+#main #v11lib-fullmodal .v11lib-full-lockmsg{white-space:normal;overflow-wrap:anywhere}
+#main #v11lib-fullmodal article.v11lib-full-locked{opacity:.8;border-style:dashed}
+#main #v11lib-fullabout{margin-top:14px}
+@media(max-width:640px){
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .banner{min-height:0;height:auto}
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .banner > img{display:none}
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .banner{position:relative;padding:12px 16px;background:#182033;border-radius:14px}
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .banner > .bx{position:static;inset:auto;padding:0;background:none;transform:none;width:auto;min-height:0;display:block}
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .banner h1{margin:0;font-size:24px;line-height:1.2;color:#fffaf0}
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > .banner .hud{display:none}
+ #main.v11lib-fullpage:has(> #libres > #v11lib-fullmodal) > #libcount{margin:8px 0}
+ #main #v11lib-fullmodal .v11lib-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:10px 10px 8px}
+ #main #v11lib-fullmodal .v11lib-headrow{grid-column:1;grid-row:1;min-width:0}
+ #main #v11lib-fullmodal .v11lib-headrow>div{min-width:0}
+ #main #v11lib-fullmodal .v11lib-htitle{font-size:16px;line-height:1.2}
+ #main #v11lib-fullmodal .v11lib-hsub{font-size:12px;line-height:1.3}
+ #main #v11lib-fullmodal .v11lib-viewrow{grid-column:2;grid-row:1;margin:0;align-self:center}
+ #main #v11lib-fullmodal .v11lib-central-total{display:none}
+ #main #v11lib-fullmodal .v11lib-viewtog{padding:2px}
+ #main #v11lib-fullmodal .v11lib-viewbtn{min-width:60px;padding:4px 8px}
+ #main #v11lib-fullmodal .v11lib-viewbtn svg{display:none}
+ #main #v11lib-fullmodal .v11lib-tabs,
+ #main #v11lib-fullmodal .v11lib-tools{grid-column:1/-1;min-width:0;margin:0}
+ #main #v11lib-fullmodal .v11lib-hero{margin:10px 10px 2px;padding:10px 12px}
+ #main #v11lib-fullmodal .v11lib-hero .v11lib-cover.big{width:76px;flex:0 0 76px}
+ #main #v11lib-fullmodal .v11lib-hero-main{gap:12px;align-items:center}
+ #main #v11lib-fullmodal .v11lib-hero-acts{margin-top:8px;flex-wrap:wrap}
+ #main #v11lib-fullmodal .v11lib-hero-acts .v11lib-btn{min-width:0;flex:1 1 28%;padding-left:5px;padding-right:5px;white-space:normal;text-align:center}
+ #main #v11lib-fullmodal .v11lib-row-h{padding:0 12px}
+ #main #v11lib-fullmodal .v11lib-track{padding-left:12px;padding-right:12px;scroll-padding-inline:12px}
+}
+#main #v11lib-fullmodal .v11lib-detail-acts .v11lib-btn{box-sizing:border-box;white-space:normal}
+#main #v11lib-fullmodal .v11lib-full-locked .v11lib-cover-t{color:#eef2f8}
+
 </style>
 <style id="v11-unlock-gate-css">
 /* ===== V11 Pass-to-unlock (CB-8) ===== */
@@ -5246,12 +5312,14 @@ const LIBRARY=(()=>{
   ${open3()&&data3().checked?`<p class="sub v11libchecked">Weeks 3–80 library: links checked ${esc(data3().checked)}.</p>`:""}
   <p class="sub">${esc(d.report_a_mistake||"")}</p></details>`}
  function state(){const q=($("#q")||{}).value||"",wk=($("#subj")||{}).value||"";return {q,wk}}
- function paint(){const out=$("#libres");if(!out)return;const {q,wk}=state();const d=data();
+ function paint(legacy){const out=$("#libres");if(!out)return;const {q,wk}=state();const d=data();
   let rows=0,uniq=new Set();(d.weeks||[]).forEach(w=>w.lessons.forEach(l=>l.resources.forEach(r=>{rows++;uniq.add(r.url)})));
   const c=$("#libcount");
   if(open3()){const d3=data3();d3.lessons.forEach(l=>l.resources.forEach(r=>{rows++;uniq.add(r.url)}));
    if(c)c.textContent=`Weeks 1–80 (preview): ${rows} resources (${uniq.size} unique links), none required. A lesson that covers several weeks is listed under each of them.`}
   else if(c)c.textContent=`Weeks 1–2: ${rows} resources (${uniq.size} unique links), none required.`;
+  if(out.parentElement===document.getElementById("main")&&window.__fullLibrary&&!d.__parseError&&Array.isArray(d.weeks)){
+   if(window.__fullLibrary.render(out,intro,legacy===true))return}
   out.innerHTML=intro()+body(q,wk)}
  function enhance(){const row=document.querySelector("#main .row, #ipbody .row");const s=$("#subj");
   if(s&&!s.dataset.v11){s.dataset.v11="1";
@@ -5259,14 +5327,14 @@ const LIBRARY=(()=>{
    else s.innerHTML=`<option value="">All weeks</option><option value="1">Week 1</option><option value="2">Week 2</option>`;
    const lab=document.querySelector('label[for="subj"]');if(lab)lab.textContent="Week"}
   const q=$("#q");if(q&&!q.dataset.v11){q.dataset.v11="1";q.placeholder="e.g. Python, Terminal, negative numbers"}
-  [$("#q"),$("#subj")].forEach(el=>{if(el&&!el.dataset.v11b){el.dataset.v11b="1";el.addEventListener("input",paint);el.addEventListener("change",paint)}})}
+  [$("#q"),$("#subj")].forEach(el=>{if(el&&!el.dataset.v11b){el.dataset.v11b="1";el.addEventListener("input",()=>paint(true));el.addEventListener("change",()=>paint(true))}})}
  function playClick(btn){const id=btn.getAttribute("data-yt");if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;
   const wrap=btn.closest(".v11libplay");const f=document.createElement("iframe");
   f.src="https://www.youtube-nocookie.com/embed/"+id+"?rel=0&playsinline=1";f.title=btn.getAttribute("data-title")||"YouTube video";f.className="v11libframe";
   f.setAttribute("allow","accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture");f.setAttribute("allowfullscreen","");f.setAttribute("referrerpolicy","strict-origin-when-cross-origin");f.setAttribute("loading","lazy");
   wrap.innerHTML="";wrap.appendChild(f);const p=document.createElement("p");p.className="sub v11libfallback";p.textContent="If the video does not load, use Open on YouTube above.";wrap.appendChild(p)}
  document.addEventListener("click",e=>{const b=e.target.closest(".v11libplaybtn");if(b){e.preventDefault();playClick(b)}});
- return {data,data3,open3,gateOf,gateDone,labSubmitted,paint,enhance,LAB_STEP,body}
+ return {data,data3,open3,allWeeks,gateOf,gateDone,labSubmitted,paint,enhance,LAB_STEP,body}
 })();
 window.__library=LIBRARY;
 renderLibrary=function(){const out=$("#libres");if(!out)return;LIBRARY.enhance();LIBRARY.paint()};
@@ -8268,6 +8336,7 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
   }
 
   function roomFor(k){
+    if (currentMode && currentMode.full) return fullSections[k];
     if (currentMode && currentMode.panel) return panelSections[k];
     if (currentMode && currentMode.central) return centralSections[k];
     return shelfRoomFor(k);
@@ -8423,7 +8492,12 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
       (e.h ? '<span class="v11lib-cover-h" title="Hosted PDF">Hosted</span>' : '') +
     '</span>';
   }
+  function fullVideoOpen(e){
+    if (!e.fullCourse || e.locked || !e.video || !e.u) return '';
+    return '<a class="v11lib-btn" href="' + esc(e.u) + '" target="_blank" rel="noopener noreferrer">Open on YouTube &#8599;</a>';
+  }
   function actionsHtml(e){
+    if (e.locked) return '';
     if (e.video) {
       return '<button type="button" class="v11lib-btn pri" data-lib-play="' + esc(e.id) + '" aria-label="Play video: ' + esc(e.t) + '">&#9654; Play video</button>';
     }
@@ -8434,6 +8508,18 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
       (dlHref ? '<a class="' + dlCls + '" href="' + esc(dlHref) + '" target="_blank" rel="noopener noreferrer">' + dlLabel + '</a>' : '');
   }
   function findEntry(id){
+    if (currentMode && currentMode.full) {
+      const keys = [currentMode.activeKey].concat(Object.keys(fullSections).filter(k => k !== currentMode.activeKey));
+      for (const k of keys) {
+        const sec = fullSections[k];
+        const e = sec && (sec.entries || []).find(x => x.id === id);
+        if (e) {
+          if (e.fullCheck && !e.fullCheck()) return null;
+          return { e: e, roomKey: k };
+        }
+      }
+      return null;
+    }
     if (currentMode && currentMode.panel) {
       for (const k of Object.keys(panelSections)) {
         const e = (panelSections[k].entries || []).find(x => x.id === id);
@@ -8467,9 +8553,10 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
         '<p>Try a different word, or choose <strong>All</strong> to see every title.</p></div>';
     }
     // Featured: the shelf's chosen pick when it is still shown, otherwise the first match.
-    let feat = filtered.find(e => e.id === FEATURED[roomKey]) || filtered[0];
-    const featLabel = (feat.id === FEATURED[roomKey] || (feat.video && !currentQuery.trim() && feat === allEntries[0]) || (currentMode && currentMode.panel && !currentQuery.trim() && currentGroup === "ALL")) ? "Featured pick" : "Top match";
-    let html =
+    const featurePool = currentMode && currentMode.full ? filtered.filter(e => !e.locked) : filtered;
+    let feat = (currentMode && currentMode.full ? featurePool : filtered).find(e => e.id === FEATURED[roomKey]) || featurePool[0];
+    const featLabel = !feat ? '' : (feat.id === FEATURED[roomKey] || (feat.video && !currentQuery.trim() && feat === allEntries[0]) || ((currentMode && (currentMode.panel || currentMode.full)) && !currentQuery.trim() && currentGroup === "ALL" && !currentMode.week)) ? "Featured pick" : "Top match";
+    let html = !feat ? '' :
       '<section class="v11lib-hero" data-entry-id="' + esc(feat.id) + '" aria-label="Featured: ' + esc(feat.t) + '">' +
         '<div class="v11lib-hero-bg" aria-hidden="true"></div>' +
         '<div class="v11lib-hero-main">' + coverHtml(feat, roomKey, true) +
@@ -8479,7 +8566,7 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
           (feat.p ? '<p class="v11lib-hero-p">' + esc(feat.p) + '</p>' : '') +
           (feat.n ? '<p class="v11lib-hero-n">' + esc(feat.n) + '</p>' : '') +
         '</div></div>' +
-        '<div class="v11lib-hero-acts">' + actionsHtml(feat) +
+        '<div class="v11lib-hero-acts">' + actionsHtml(feat) + fullVideoOpen(feat) +
           '<button type="button" class="v11lib-btn v11lib-hero-info" data-lib-detail="' + esc(feat.id) + '">Details</button>' +
         '</div>' +
       '</section>';
@@ -8490,7 +8577,7 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
     const perTopic = roomKey === GARDEN_VIDEOS;
     const rows = new Map();
     for (const e of filtered) {
-      const key = perTopic ? JSON.stringify([e.g, e.st || e.g]) : (bySub ? (e.st || e.g) : e.g);
+      const key = perTopic ? JSON.stringify([e.g, e.st || e.g]) : (bySub && !(currentMode && currentMode.full && currentMode.activeKey === FULL_TYPES) ? (e.st || e.g) : e.g);
       if (!rows.has(key)) rows.set(key, []);
       rows.get(key).push(e);
     }
@@ -8502,12 +8589,21 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
         lastGroup = items[0].g;
         html += '<h3 class="v11lib-video-group">' + esc(lastGroup) + '</h3>';
       }
-      html += '<section class="v11lib-row"' + (perTopic ? ' data-lib-parent="' + esc(items[0].g) + '"' : '') + ' data-lib-row="' + esc(name) + '">' +
+      html += '<section class="v11lib-row"' + (currentMode && currentMode.full && currentMode.activeKey === FULL_WEEKS ? ' data-lib-week="' + esc(items[0].week) + '"' : '') + (perTopic ? ' data-lib-parent="' + esc(items[0].g) + '"' : '') + ' data-lib-row="' + esc(name) + '">' +
         '<div class="v11lib-row-h"><h3 class="v11lib-row-t">' + esc(name) + '</h3>' +
           '<span class="v11lib-row-n">' + items.length + '</span></div>' +
         '<div class="v11lib-track" role="list">';
       for (const e of items) {
-        html += '<button type="button" class="v11lib-tile" role="listitem" data-lib-detail="' + esc(e.id) + '" data-entry-id="' + esc(e.id) + '" aria-label="' + esc(e.t) + (e.p ? ", " + esc(e.p) : "") + (e.video ? '. Play video' : '. Show details') + '">' +
+        if (e.locked) {
+          html += '<div class="v11lib-tile v11lib-full-locked" role="listitem" aria-disabled="true"' + fullAttrs(e) + '>' +
+            '<span class="v11lib-cover" style="--c1:#292d36;--c2:#171a21;--ca:#cbd2df">' +
+            '<span class="v11lib-fbadge">' + esc(e.fullKind === "video" ? "Video" : "Reading") + '</span>' +
+            '<span class="v11lib-full-lockicon" aria-hidden="true">&#128274;</span>' +
+            '<span class="v11lib-cover-t">' + esc(e.t) + '</span></span>' +
+            '<span class="v11lib-tile-p v11lib-full-lockmsg">' + esc(e.n) + '</span></div>';
+          continue;
+        }
+        html += '<button type="button" class="v11lib-tile" role="listitem"' + (e.fullCourse ? fullAttrs(e) : '') + ' data-lib-detail="' + esc(e.id) + '" data-entry-id="' + esc(e.id) + '" aria-label="' + esc(e.t) + (e.p ? ", " + esc(e.p) : "") + (e.video ? '. Play video' : '. Show details') + '">' +
           coverHtml(e, roomKey, false) +
           (e.p ? '<span class="v11lib-tile-p">' + esc(e.p) + '</span>' : '') +
         '</button>';
@@ -8537,8 +8633,9 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
           '<button type="button" class="v11lib-close v11lib-detail-close" aria-label="Close details">&#10005;</button>' +
         '</div>' +
         (e.n ? '<p class="v11lib-cnote">' + esc(e.n) + '</p>' : '') +
+        (e.detailExtra ? '<p class="v11lib-cnote">' + esc(e.detailExtra) + '</p>' : '') +
         (rightsTxt ? '<p class="v11lib-crights">' + esc(rightsTxt) + '</p>' : '') +
-        '<div class="v11lib-cacts v11lib-detail-acts">' + actionsHtml(e) + '</div>' +
+        '<div class="v11lib-cacts v11lib-detail-acts">' + actionsHtml(e) + fullVideoOpen(e) + '</div>' +
       '</div>' +
     '</div>';
   }
@@ -8642,7 +8739,10 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
     const modal = modalEl();
     if (!modal || !currentMode) return;
     const central = !!currentMode.central;
-    if (currentMode.panel) currentMode.keys = Object.keys(refreshPanel());
+    if (currentMode.full) {
+      currentMode.keys = Object.keys(refreshFull());
+      if (!fullSections[currentMode.activeKey]) currentMode.activeKey = currentMode.keys[0];
+    } else if (currentMode.panel) currentMode.keys = Object.keys(refreshPanel());
     else if (central) currentMode.keys = Object.keys(refreshCentral());
     const rm = roomFor(currentMode.activeKey);
     if (!rm) return;
@@ -8658,10 +8758,17 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
 
     const q = currentQuery.trim().toLowerCase();
     const filtered = allEntries.filter(e => {
+      if (currentMode.full && currentMode.week !== undefined && currentMode.week !== "") {
+        const w = currentMode.week;
+        if (w === "released12") { if (!(e.week <= 2)) return false; }
+        else if (e.fullWeeks ? !e.fullWeeks.map(String).includes(String(w)) : String(e.week) !== String(w)) return false;
+      }
       if (currentGroup !== "ALL" && e.g !== currentGroup) return false;
       if (q) {
         const hay = (e.t + " " + e.p + " " + e.g + " " + e.st + " " + e.n + " " + e.f).toLowerCase();
-        if (!hay.includes(q)) return false;
+        if (currentMode.full && (currentMode.activeKey === FULL_WEEKS || currentMode.activeKey === FULL_TYPES)) {
+          if (!q.split(/\s+/).every(w => hay.includes(w))) return false;
+        } else if (!hay.includes(q)) return false;
       }
       return true;
     });
@@ -8678,7 +8785,7 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
       '</div>'
     ) : "";
 
-    const chipsHtml = groups.length > 1 ? (
+    let chipsHtml = groups.length > 1 ? (
       '<div class="v11lib-chips" aria-label="Filter by group">' +
         '<button type="button" class="v11lib-chip' + (currentGroup === "ALL" ? " on" : "") + '" data-lib-grp="ALL">All (' + allEntries.length + ')</button>' +
         groups.map(g => {
@@ -8688,6 +8795,25 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
       '</div>'
     ) : "";
 
+    const fullCourse = !!(currentMode.full && (currentMode.activeKey === FULL_WEEKS || currentMode.activeKey === FULL_TYPES));
+    if (fullCourse) {
+      const weeks = [...new Set(fullSections[FULL_WEEKS].entries.map(e => e.week))].sort((a, b) => a - b);
+      if (weeks.length > 4) {
+        if (currentMode.activeKey === FULL_WEEKS) {
+          chipsHtml = '<select class="v11lib-search v11lib-fullweek" aria-label="Filter catalog by week">' +
+            '<option value="">All weeks</option>' +
+            (weeks.some(w => w > 2) ? '<option value="released12">Weeks 1–2 (released)</option>' : '') +
+            weeks.map(w => '<option value="' + esc(w) + '">Week ' + esc(w) + '</option>').join("") +
+            '</select>';
+        } else {
+          chipsHtml += '<select class="v11lib-search v11lib-fullweek" aria-label="Filter catalog by week">' +
+            '<option value="">All weeks</option>' +
+            (weeks.some(w => w > 2) ? '<option value="released12">Weeks 1–2 (released)</option>' : '') +
+            weeks.map(w => '<option value="' + esc(w) + '">Week ' + esc(w) + '</option>').join("") +
+            '</select>';
+        }
+      }
+    }
     const view = getView();
     let bodyHtml = "";
     if (view === "stream") {
@@ -8715,7 +8841,7 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
             const dlCls = e.h ? "v11lib-btn hosted" : "v11lib-btn";
             const rightsTxt = formatRightsLine(e);
             bodyHtml +=
-              '<article class="v11lib-card" data-entry-id="' + esc(e.id) + '">' +
+              '<article class="v11lib-card' + (e.locked ? ' v11lib-full-locked' : '') + '"' + (e.fullCourse ? fullAttrs(e) : '') + (e.locked ? ' aria-disabled="true"' : '') + ' data-entry-id="' + esc(e.id) + '">' +
                 '<h5 class="v11lib-ctit">' + esc(e.t) + '</h5>' +
                 '<div class="v11lib-cmeta">' +
                   (e.p ? '<span>' + esc(e.p) + '</span>' : '') +
@@ -8748,7 +8874,7 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
 
     if (central && q) {
       const others = [];
-      const secs = currentMode.panel ? panelSections : centralSections;
+      const secs = currentMode.full ? fullSections : currentMode.panel ? panelSections : centralSections;
       for (const k of currentMode.keys) {
         if (k === currentMode.activeKey) continue;
         const n = secs[k].entries.filter(e => matchesQuery(e, q)).length;
@@ -8776,9 +8902,9 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
     modal.innerHTML =
       '<div class="v11lib-head">' +
         '<div class="v11lib-headrow">' +
-          '<div><h2 class="v11lib-htitle" id="' + (currentMode.panel ? 'v11lib-panel-htitle' : 'v11lib-htitle') + '">' + esc(rm.name) + (currentMode.panel ? '' : ' · Library Shelf') + '</h2>' +
+          '<div><h2 class="v11lib-htitle" id="' + (currentMode.full ? 'v11lib-full-htitle' : currentMode.panel ? 'v11lib-panel-htitle' : 'v11lib-htitle') + '">' + esc(rm.name) + (currentMode.panel || currentMode.full ? '' : ' · Library Shelf') + '</h2>' +
           '<p class="v11lib-hsub">' + esc(subText) + '</p></div>' +
-          (currentMode.panel ? '' : '<button type="button" class="v11lib-close" aria-label="Close library shelf">&#10005;</button>') +
+          (currentMode.panel || currentMode.full ? '' : '<button type="button" class="v11lib-close" aria-label="Close library shelf">&#10005;</button>') +
         '</div>' +
         '<div class="v11lib-viewrow">' +
           (central ? centralTotalHtml() : '') +
@@ -8846,12 +8972,42 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
         if (nb2 && matchMedia("(pointer:fine)").matches) { try { nb2.focus({ preventScroll: true }); } catch (e) {} }
       };
     });
+    if (currentMode.full) {
+      const ws = modal.querySelector(".v11lib-fullweek");
+      if (ws) {
+        ws.value = currentMode.week || "";
+        ws.onchange = () => {
+          currentMode.week = ws.value;
+          currentGroup = "ALL";
+          renderBrowser();
+        };
+      }
+    }
     wireDetailTriggers(modal);
     modal.querySelectorAll("[data-lib-tab]").forEach(btn => {
       btn.onclick = () => {
-        currentMode.activeKey = btn.getAttribute("data-lib-tab");
+        const nextTab = btn.getAttribute("data-lib-tab");
+        const keep = currentMode.full && [FULL_WEEKS, FULL_TYPES].includes(currentMode.activeKey) && [FULL_WEEKS, FULL_TYPES].includes(nextTab);
+        const keptQuery = currentQuery;
+        if (currentMode.full) {
+          let keptWeek = currentMode.week || "";
+          if (keep && !keptWeek && currentMode.activeKey === FULL_WEEKS && currentGroup !== "ALL") {
+            keptWeek = currentGroup.replace(/^Week /, "");
+          }
+          currentMode.week = keep ? keptWeek : "";
+          if (keep && nextTab === FULL_WEEKS && keptWeek && keptWeek !== "released12") {
+            const needsSelect = fullSections[FULL_WEEKS] && new Set(fullSections[FULL_WEEKS].entries.map(e => e.week)).size > 4;
+            if (!needsSelect) { currentMode.week = ""; currentMode.pendingGroup = "Week " + keptWeek; }
+          }
+        }
+        currentMode.activeKey = nextTab;
         currentGroup = "ALL";
         currentQuery = "";
+        if (keep) currentQuery = keptQuery;
+        if (currentMode.full && currentMode.pendingGroup) {
+          currentGroup = currentMode.pendingGroup;
+          delete currentMode.pendingGroup;
+        }
         renderBrowser();
       };
     });
@@ -8878,6 +9034,11 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
 
   function centralTotalHtml(){
     let entries = 0, videos = 0;
+    if (currentMode && currentMode.full) {
+      const active = fullSections[currentMode.activeKey];
+      return '<p class="v11lib-central-total">Full Library Catalog<br><strong>' +
+        (active.fullCourse ? esc(active.summary) : esc(active.name)) + '</strong></p>';
+    }
     for (const sec of Object.values(currentMode && currentMode.panel ? panelSections : centralSections)) {
       if (sec.isVideo) videos += sec.entries.length;
       else entries += sec.entries.length;
@@ -9061,11 +9222,13 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
   let panelSections = {};
   let panelModal = null;
   let surface = "modal";
-  const surfState = { modal: null, panel: null };
+  const surfState = { modal: null, panel: null, full: null };
+  let fullModal = null;
   const PANEL_COURSE = "panel-course";
 
-  function shellEl(){ return surface === "panel" ? panelModal : backdrop; }
+  function shellEl(){ return surface === "full" ? fullModal : surface === "panel" ? panelModal : backdrop; }
   function modalEl(){
+    if (surface === "full") return fullModal;
     if (surface === "panel") return panelModal;
     return backdrop ? backdrop.querySelector("#v11lib-modal") : null;
   }
@@ -9081,13 +9244,15 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
   document.addEventListener("pointerdown", ev => {
     const t = ev.target;
     if (!t || !t.closest) return;
-    if (panelModal && panelModal.contains(t)) useSurface("panel");
+    if (fullModal && fullModal.contains(t)) useSurface("full");
+    else if (panelModal && panelModal.contains(t)) useSurface("panel");
     else if (backdrop && backdrop.contains(t)) useSurface("modal");
   }, true);
   document.addEventListener("focusin", ev => {
     const t = ev.target;
     if (!t || !t.closest) return;
-    if (panelModal && panelModal.contains(t)) useSurface("panel");
+    if (fullModal && fullModal.contains(t)) useSurface("full");
+    else if (panelModal && panelModal.contains(t)) useSurface("panel");
     else if (backdrop && backdrop.contains(t)) useSurface("modal");
   }, true);
 
@@ -9257,6 +9422,153 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
     if (t && t.closest && t.closest("#ipanel .ihandle2, #ipanel #ihandle")) schedulePanel();
   }, true);
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", schedulePanel); else schedulePanel();
+
+
+  /* ===== Full Library Catalog page (#/library and its subroutes) ===== */
+  const FULL_WEEKS = "full-weeks";
+  const FULL_TYPES = "full-types";
+  var fullSections = {};
+  let fullIntro = () => "";
+
+  function fullAttrs(e){
+    return ' data-lib-id="' + esc(e.fullId) + '" data-lesson-id="' + esc(e.lessonId) + '" data-kind="' + esc(e.fullKind) + '"' +
+      (e.locked ? ' data-locked="true"' : '');
+  }
+
+  function refreshFull(){
+    const L = window.__library;
+    const out = {};
+    if (!L) return out;
+    const weeks = L.allWeeks();
+    const byWeek = [];
+    const byType = [];
+    const seen = new Set();
+    weeks.forEach(w => {
+      (w.lessons || []).forEach(l => {
+        const g = L.gateOf(l);
+        const done = L.gateDone(l);
+        (l.resources || []).forEach((r, i) => {
+          const locked = r.show_when === "after_submission" && !done;
+          const identity = String(r.id || (l.lesson_id + "-" + i));
+          const id = "full-" + w.week + "-" + identity;
+          let e;
+          if (locked) {
+            const sit = g.kind === "sitting";
+            e = {
+              id: id, g: "Week " + w.week, st: l.title || "", 
+              t: (r.kind === "video" ? "Video" : "Reading") + " for after the " + (sit ? "sitting" : "scored work"),
+              p: "", f: "Locked", sz: "", 
+              n: sit ? "Opens after your sitting (" + g.label + "). Your teacher opens it." : "Opens after you submit " + g.label,
+              u: "", d: "", h: "", r: "", week: w.week, locked: true
+            };
+          } else {
+            e = courseEntry(r, "Week " + w.week, l.title || "", w.week);
+            e.id = id;
+            delete e.video;
+            if (r.kind === "video" && /^[A-Za-z0-9_-]{11}$/.test(r.youtube_id || "")) {
+              e.video = { yt: r.youtube_id, title: r.title || "", src: r.source || "" };
+            }
+            const coverage = l.weeks && l.weeks.length > 1 ?
+              "Covers Weeks " + l.weeks[0] + "–" + l.weeks[l.weeks.length - 1] + "." : "";
+            e.detailExtra = [r.watch_note || "", l.how_to_use || "", coverage].filter(Boolean).join(" ");
+            if (r.download_url) e.d = r.download_url;
+            if (r.show_when === "after_submission") e.fullCheck = () => L.gateDone(l);
+          }
+          Object.assign(e, { fullCourse: true, fullId: identity, lessonId: l.lesson_id, fullKind: r.kind });
+          byWeek.push(e);
+          if (!seen.has(identity)) {
+            seen.add(identity);
+            byType.push(Object.assign({}, e, {
+              id: "type-" + id,
+              g: r.kind === "video" ? "Videos" : "Readings",
+              st: "Week " + w.week + " · " + (l.title || ""),
+              fullWeeks: l.weeks && w.week > 2 ? l.weeks.slice() : [w.week]
+            }));
+          }
+        });
+      });
+    });
+    const lockedCount = [...new Set(byWeek.filter(e => e.locked).map(e => e.fullId))].length;
+    const summary = seen.size + " resources · optional" + (lockedCount ? " · " + lockedCount + " locked" : "");
+    out[FULL_WEEKS] = { name: "Course 101 · By week", entries: byWeek, fullCourse: true, summary: summary };
+    byType.sort((a, b) => (a.g === b.g ? 0 : a.g === "Readings" ? -1 : 1));
+    out[FULL_TYPES] = { name: "Course 101 · By type", entries: byType, fullCourse: true, summary: summary };
+    const central = refreshCentral();
+    Object.keys(central).forEach(k => { out[k] = central[k]; });
+    fullSections = out;
+    return out;
+  }
+
+  function renderFull(out, legacy){
+    if (!out || out.parentElement !== document.getElementById("main")) return false;
+    const prev = surface;
+    useSurface("full");
+    try {
+      let fm = out.querySelector(":scope > #v11lib-fullmodal");
+      if (!fm || fm !== fullModal) {
+        out.innerHTML = '<div class="v11lib-modal v11lib-central v11lib-fullmode" id="v11lib-fullmodal" role="region" aria-label="Full Library Catalog"></div><div id="v11lib-fullabout"></div>';
+        fm = out.querySelector("#v11lib-fullmodal");
+        fullModal = fm;
+        currentMode = { keys: [], activeKey: FULL_WEEKS, central: true, full: true, week: "" };
+        currentGroup = "ALL";
+        currentQuery = "";
+        detailId = null;
+        detailOpener = null;
+        out.parentElement.classList.add("v11lib-fullpage");
+        out.querySelector("#v11lib-fullabout").innerHTML = fullIntro();
+      }
+      if (legacy) {
+        const q = (document.querySelector("#main #q") || {}).value || "";
+        const wk = (document.querySelector("#main #subj") || {}).value || "";
+        if (![FULL_WEEKS, FULL_TYPES].includes(currentMode.activeKey)) currentMode.activeKey = FULL_WEEKS;
+        currentQuery = q;
+        currentGroup = "ALL";
+        currentMode.week = wk === "12" && window.__library.open3() ? "released12" : wk;
+      }
+      renderBrowser();
+      surfState.full = snapState();
+    } finally {
+      if (prev !== "full") useSurface(prev);
+    }
+    return true;
+  }
+  window.__fullLibrary = {
+    render: function(out, intro, legacy){ fullIntro = intro; return renderFull(out, legacy); }
+  };
+
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && (!backdrop || !backdrop.classList.contains("open")) &&
+        fullModal && fullModal.isConnected && fullModal.querySelector("#v11lib-detail")) {
+      if (e.v11VideoEscape || document.querySelector(".v11vid-fromlib")) return;
+      e.stopPropagation();
+      useSurface("full");
+      closeDetail(true);
+    }
+  }, true);
+
+  // Assistive technology and scripted activation may not send pointer or focus events first.
+  ["click","input","change"].forEach(type => document.addEventListener(type, e => {
+    const t = e.target;
+    if (t && fullModal && fullModal.contains(t)) useSurface("full");
+  }, true));
+  window.addEventListener("hashchange", () => {
+    if (fullModal && !fullModal.isConnected) {
+      const m = document.getElementById("main");
+      if (m) m.classList.remove("v11lib-fullpage");
+    }
+  });
+
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest("#v11lib-fullmodal a");
+    if (!a) return;
+    const holder = a.closest("[data-entry-id]");
+    if (!holder) return;
+    const prev = surface;
+    useSurface("full");
+    const found = findEntry(holder.getAttribute("data-entry-id"));
+    if (prev !== "full") useSurface(prev);
+    if (!found || found.e.locked) { e.preventDefault(); e.stopPropagation(); if (window.__library) window.__library.paint(); }
+  }, true);
 
   // Expose tiny API for tests
   window.__offlineLibrary = { open: openBrowser, close: closeBrowser, rooms: ROOMS, shelfRoomFor: shelfRoomFor };
