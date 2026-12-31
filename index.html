@@ -8774,9 +8774,12 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
     });
 
     const isMulti = currentMode.keys.length > 1;
+    const tabKeys = currentMode.full && currentMode.keys.includes(CAMPUS_VIDEOS)
+      ? [CAMPUS_VIDEOS].concat(currentMode.keys.filter(k => k !== CAMPUS_VIDEOS))
+      : currentMode.keys;
     const tabsHtml = isMulti ? (
       '<div class="v11lib-tabs" role="tablist" aria-label="Library collections">' +
-      currentMode.keys.map(k => {
+      tabKeys.map(k => {
         const r = roomFor(k);
         const on = k === currentMode.activeKey;
         return '<button type="button" class="v11lib-tab' + (on ? " on" : "") + '" role="tab" aria-selected="' + on + '" data-lib-tab="' + esc(k) + '">' +
@@ -8929,7 +8932,10 @@ window.OFFLINE_LIBRARY={"rooms":{"gardens":{"key":"gardens","name":"The Botanica
       if (tabs) {
         tabs.scrollLeft = tabsScroll;
         const active = tabs.querySelector(".v11lib-tab.on");
-        if (active) {
+        if (currentMode.full && !oldTabs && currentMode.activeKey === FULL_WEEKS) {
+          // Open the full catalogue with Campus Videos first, keeping Course 101 active.
+          tabs.scrollLeft = 0;
+        } else if (active) {
           const tr = tabs.getBoundingClientRect(), ar = active.getBoundingClientRect();
           if (!sameSection || ar.left < tr.left - 1 || ar.right > tr.right + 1) {
             const items = [...tabs.querySelectorAll("[data-lib-tab]")];
